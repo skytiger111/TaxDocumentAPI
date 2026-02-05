@@ -1,0 +1,37 @@
+## [Visual Studio]
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.mono/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+mono_crash.*
+
+## [Build Results]
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+
+## [Project Specific]
+logs/
+taxdata/
+**/downloads/
+*.pdf
+
+## [Operating System]
+.DS_Store
+Thumbs.db
+
+## [Other]
+*.log
+*.tmp
+.ionide/
+.history/
